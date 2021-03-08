@@ -1,7 +1,6 @@
 # INICIAÇÃO DE PROJETO BUSINESS CASE
 
 ##  Tabela de Valor Presente, VPL e IBC
-
  |**VP RECEITA**| |**VP DESPESAS**
 :-----:|:-----:|:-----:|:-----:
 0|R$0,00| |-R$48.683,86
