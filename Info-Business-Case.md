@@ -1,6 +1,6 @@
 **Índice Benefício-Custo:** O IBC entre os ganhos e investimentos para o período de 24 meses foi de 3,45.
 
-**VPL:**O Valor Presente líquido do projeto em 24 meses somou uma quantia de R$7.169.863,79.
+**VPL:** O Valor Presente líquido do projeto em 24 meses somou uma quantia de R$7.169.863,79.
 
 **PAYBACK:** O tempo de payback do projeto resultou em 19 meses.
 
