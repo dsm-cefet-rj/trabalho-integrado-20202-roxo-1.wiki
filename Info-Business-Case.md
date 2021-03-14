@@ -1,8 +1,8 @@
-**Índice Benefício-Custo:** O IBC entre os ganhos e investimentos para o período de 24 meses foi de 3,45.
+**Índice Benefício-Custo:** O IBC entre os ganhos e investimentos para o período de 24 meses foi de 1,06.
 
-**VPL:** O Valor Presente líquido do projeto em 24 meses somou uma quantia de R$7.169.863,79.
+**VPL:** O Valor Presente líquido do projeto em 24 meses somou uma quantia de R$R$691.374,74.
 
-**PAYBACK:** O tempo de payback do projeto resultou em 19 meses.
+**PAYBACK:** O tempo de payback do projeto resultou em 24 meses.
 
 **BENEFÍCIOS:** Um aplicativo trará mais comodidade para acompanhamento da saúde do paciente. O aplicativo será simples e fácil de usar. Médicos podem acompanhar o histórico médico do paciente com mais facilidade. Haverá facilidade de encontrar médicos bons com preços acessíveis ou que estão relacionados em algum plano de saúde. O sistema orienta pessoas em medidas de primeiros socorros e como agir em certas situações e, consequentemente, priorizando pacientes que precisam de atendimento mais urgente, além de reduzir filas de espera.
 
