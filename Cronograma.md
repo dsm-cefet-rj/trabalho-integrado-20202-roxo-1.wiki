@@ -1,3 +1,3 @@
 # Cronograma
 
-[Gantt Diagram - Cronograma](file:///C:/Users/Eduardo/Documents/Faculdade/Gerencia/Diagrama%20Gantt%20-%20grupo%20roxo.pdf)
+[Gantt Diagram - Cronograma] https://drive.google.com/file/d/1avme4hb5LQxYA6l_Qq4baPfAwwvIFQb8/view?usp=sharing
