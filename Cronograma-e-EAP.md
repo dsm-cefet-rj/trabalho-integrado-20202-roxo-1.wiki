@@ -1,8 +1,5 @@
 # Cronograma
 
-[Gantt Diagram] - https://drive.google.com/file/d/12vXU2YotBhGudSJmZyxo6gKzOtx6fLZG/view?usp=sharing
-# EAP
-
 **1 - Atendimento Médico por Celular**|**112 dias**|**11/02/21 07:00**|**02/06/21 17:00**
 -----|-----|-----|-----
 1.1 - Gerenciamento de Projeto|7 dias|11/02/21 07:00|17/02/21 17:00
@@ -39,3 +36,4 @@
 1.2.4.2 - Teste funcional/operacional|3 dias|28/05/21 08:00|30/05/21 17:00
 1.2.4.3 - Teste de Segurança|3 dias|31/05/21 08:00|02/06/21 17:00
  
+# EAP
