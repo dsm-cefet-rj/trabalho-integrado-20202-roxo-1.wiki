@@ -37,3 +37,6 @@
 1.2.4.3 - Teste de Segurança|3 dias|31/05/21 08:00|02/06/21 17:00
  
 # EAP
+
+![EAP](https://docs.google.com/drawings/d/1C-3U5Ekdz-nqn58lPoWMBfCfzuOhWYEbI77Sodqn8M8/edit)
+
