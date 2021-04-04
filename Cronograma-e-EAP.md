@@ -38,5 +38,5 @@
  
 # EAP
 
-[EAP](file:///C:/Users/Eduardo/Documents/Faculdade/Gerencia/Diagrama%20Gantt%20-%20grupo%20roxo.pdf)
+[EAP](https://drive.google.com/file/d/1zL26Vb2ey30CqyZJEFnFTev1m3V2LTmU/view?usp=sharing)
 
