@@ -38,5 +38,5 @@
  
 # EAP
 
-![EAP](https://docs.google.com/drawings/d/1C-3U5Ekdz-nqn58lPoWMBfCfzuOhWYEbI77Sodqn8M8/edit)
+![EAP](https://drive.google.com/file/d/1zL26Vb2ey30CqyZJEFnFTev1m3V2LTmU/view?usp=sharing)
 
