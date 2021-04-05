@@ -1,7 +1,5 @@
-**ETAPAS DO PROJETO**| | | | |**TEMPO ESTIMADO PARA CONCLUSÃO (EM DIAS)**| |**CUSTO ESTIMADO DOS DESENVOLVEDORES WEB**| | |**CUSTO ESTIMADO DOS GERENTES DE PROJETO**| | |**ORÇAMENTO SOMADO**| | |**ORÇAMENTO EXTRA ADAPTADO PARA MAIOR TEMPO DE PROJETO (125%)**| | | 
+**1 - Atendimento Médico por Celular**| | | | |**112**| |**11200**| | |**22400**| | |**33600**| | |**42000**| | | 
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
- | | | | | | | | | | | | | | | | | | | 
-1 - Atendimento Médico por Celular| | | | |112| |11200| | |22400| | |33600| | |42000| | | 
 1.1 - Gerenciamento de Projeto| | | | |7| |700| | |1400| | |2100| | |2625| | | 
 1.1.1 - Planejamento do Projeto| | | | |7| |700| | |1400| | |2100| | |2625| | | 
 1.1.1.1 - Brainstorm de ideias| | | | |1| |100| | |200| | |300| | |375| | | 
