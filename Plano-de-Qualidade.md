@@ -7,7 +7,7 @@
 **PAPEL**|**DESCRIÇÃO**
 -----|-----
 Supervisor de Qualidade|Responsável pelo processo de melhoria contínua. Semanalmente deve: Propor planos de ação para resolver causas; Acompanhar o plano; Implementar ações corretivas; Reportar os resultados
-
+| 
 Gerente do Projeto|Assegurar que o projeto fique dentro do escopo, do custo e do prazo acordados, monitorar os indicadores dos projetos, obter, selecionar e adquirir recursos humanos, financeiros e materiais, coordenar as partes interessadas, gerenciar conflitos, comunicar decisões e resultados.
 
 **Ferramentas: **
