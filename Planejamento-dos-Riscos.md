@@ -13,5 +13,4 @@ Sobrecarga de Trabalho|MODERADO|MODERADO|Trabalho deve ser dividido igualmente e
 Concorrência|MUITO ALTO|MODERADO|Focar no diferencial de nossa aplicação, nossa proposta de valor, e adquirir um espaço no mercado. Custos com Marketing
 Fraco Atendimento|MUITO BAIXO|ALTO|Acompanhamento do crescimento do app para o atendimento nunca ser fraco
 Estimativas erradas|MODERADO|ALTO|Revisão mensal das estimativas, de acordo com o progresso do projeto, das estimativas e ajustando-as se necessário
-Mudança do Escopo|MUITO BAIXO|MUITO ALTO|Definir um limite de alterações para evitar grandes impactos
 Falha de Segurança|BAIXO|MUITO ALTO|Rever e aumentar a segurança da aplicação, conforme aumento de usuários e crescimento da aplicação
