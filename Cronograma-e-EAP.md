@@ -35,7 +35,9 @@
 1.2.4.1 - Implemetação de dados|1 dia|27/05/21 08:00|27/05/21 17:00| 
 1.2.4.2 - Teste funcional/operacional|3 dias|28/05/21 08:00|30/05/21 17:00|32
 1.2.4.3 - Teste de Segurança|3 dias|31/05/21 08:00|02/06/21 17:00|33
- |||
+
+
+
 # EAP
 
 ![EAP](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-roxo-1/blob/main/EAP%20-%20Grupo%20Roxo.jpg)
