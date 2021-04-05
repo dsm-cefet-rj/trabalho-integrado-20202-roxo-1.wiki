@@ -1,6 +1,6 @@
 # Probabilidade X Impacto
 
-![PxI](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-roxo-1/blob/main/PxI.jpg)
+![PxI](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-roxo-1/blob/main/PxI%202.0.jpg)
 
 # Mitigações Riscos Ameaças
 
