@@ -1,4 +1,4 @@
-ETAPAS DO PROJETO| | | | |TEMPO ESTIMADO PARA CONCLUSÃO (EM DIAS)| |CUSTO ESTIMADO DOS DESENVOLVEDORES WEB| | |CUSTO ESTIMADO DOS GERENTES DE PROJETO| | |ORÇAMENTO SOMADO| | |ORÇAMENTO EXTRA ADAPTADO PARA MAIOR TEMPO DE PROJETO (125%)| | | 
+**ETAPAS DO PROJETO**| | | | |**TEMPO ESTIMADO PARA CONCLUSÃO (EM DIAS)**| |**CUSTO ESTIMADO DOS DESENVOLVEDORES WEB**| | |**CUSTO ESTIMADO DOS GERENTES DE PROJETO**| | |**ORÇAMENTO SOMADO**| | |**ORÇAMENTO EXTRA ADAPTADO PARA MAIOR TEMPO DE PROJETO (125%)**| | | 
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
  | | | | | | | | | | | | | | | | | | | 
 1 - Atendimento Médico por Celular| | | | |112| |11200| | |22400| | |33600| | |42000| | | 
