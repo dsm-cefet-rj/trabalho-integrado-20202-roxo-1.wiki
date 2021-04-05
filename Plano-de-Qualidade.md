@@ -17,6 +17,7 @@ Lista de Checagem ou CheckList|CheckList para todos os pontos de uma entrega. Ch
 Quadro Kanban|Um quadro que ajuda na visualização de atividades. A fazer; Fazendo; Feito; Checado; Não Planejado; Problemas. Útil para analisar o projeto como um todo.|Deve ser atualizado toda quinta-feira durante o controle de qualidade|Supervisor de Qualidade e Gerente do Projeto
 Project Libre|Programa que ajuda no controle de cronograma e exibição de desenvolvedores e suas horas respectivas de trabalho |Quando houver necessidade de alterar o cronograma devido a atrasos ou adiamentos.|Gerente do Projeto
 GitHub|Plataforma onde são inseridas as informações sobre o andamento do projeto e onde é feito as entregas semanais. |Para commit: toda quinta-feira 18:30        Para visualizar o andamento do projeto: Qualquer dia/horário; |Todos os participantes do projeto
+Microsoft Teams|Plataforma onde detalhes das entregas é inserido e onde o grupo realiza chamada de voz e comunicação |Quando houver necessidade |Todos os participantes do projeto
  | | | 
 
 
