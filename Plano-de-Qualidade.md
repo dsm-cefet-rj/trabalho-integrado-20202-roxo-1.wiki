@@ -3,17 +3,10 @@
 
 **Objetivo:** Permitir que todas as entregas sejam feitas, entregues e estejam corretas. O plano também ajudará a discernir prioridades, quais problemas são mais críticos e se houve atrasos. Será feita constantemente uma verificação de qualidade, a cada duas semanas, para confirmação dos requisitos, padrões de qualidade e entregas. Quando a aplicação estiver finalizada e pronta para ser lançada, o objetivo se passa em continuar crescendo com a aplicação, sem perder a qualidade. Atendimento deve permanecer eficiente e rápido e os dados dos usuários protegidos durante esse processo. 
 
-**Papéis e responsabilidades de qualidade :**
-**PAPEL**|**DESCRIÇÃO**
------|-----
-Supervisor de Qualidade|Responsável pelo processo de melhoria contínua. Semanalmente deve: Propor planos de ação para resolver causas; Acompanhar o plano; Implementar ações corretivas; Reportar os resultados
------|----- 
-Gerente do Projeto|Assegurar que o projeto fique dentro do escopo, do custo e do prazo acordados, monitorar os indicadores dos projetos, obter, selecionar e adquirir recursos humanos, financeiros e materiais, coordenar as partes interessadas, gerenciar conflitos, comunicar decisões e resultados.
-
 **Ferramentas:**
 **FERRAMENTA**|**DESCRIÇÃO DA APLICAÇÃO**|**QUANDO APLICAR**|**QUEM USA?**
 :-----:|:-----:|:-----:|:-----:
-Lista de Checagem ou CheckList|CheckList para todos os pontos de uma entrega. Check é dado aos pontos concluídos. Útil para analisar apenas as entregas |Toda quinta-feira|Supervisor de Qualidade
+Lista de Checagem ou CheckList|CheckList para todos os pontos de uma entrega. Check é dado aos pontos concluídos. Útil para analisar apenas as entregas |Toda quinta-feira|Gerente do Projeto
 Project Libre|Programa que ajuda no controle de cronograma e exibição de desenvolvedores e suas horas respectivas de trabalho |Quando houver necessidade de alterar o cronograma devido a atrasos ou adiamentos.|Gerente do Projeto
 GitHub|Plataforma onde são inseridas as informações sobre o andamento do projeto e onde é feito as entregas semanais. |Para commit: toda quinta-feira 18:30        Para visualizar o andamento do projeto: Qualquer dia/horário; |Todos os participantes do projeto
 Microsoft Teams|Plataforma onde detalhes das entregas é inserido e onde o grupo realiza chamada de voz e comunicação |Quando houver necessidade |Todos os participantes do projeto
