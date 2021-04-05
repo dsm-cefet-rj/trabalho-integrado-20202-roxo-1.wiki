@@ -1,0 +1,1 @@
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-roxo-1/blob/main/plano_comunicacao.jpg)
