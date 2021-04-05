@@ -10,7 +10,7 @@ Supervisor de Qualidade|Responsável pelo processo de melhoria contínua. Seman
 -----|----- 
 Gerente do Projeto|Assegurar que o projeto fique dentro do escopo, do custo e do prazo acordados, monitorar os indicadores dos projetos, obter, selecionar e adquirir recursos humanos, financeiros e materiais, coordenar as partes interessadas, gerenciar conflitos, comunicar decisões e resultados.
 
-**Ferramentas: **
+**Ferramentas:**
 **FERRAMENTA**|**DESCRIÇÃO DA APLICAÇÃO**|**QUANDO APLICAR**|**RESPONSÁVEL**
 :-----:|:-----:|:-----:|:-----:
 Lista de Checagem ou CheckList|CheckList para todos os pontos de uma entrega. Check é dado aos pontos concluídos. Útil para analisar apenas as entregas |Toda quinta-feira|Supervisor de Qualidade
