@@ -7,7 +7,7 @@
 **PAPEL**|**DESCRIÇÃO**
 -----|-----
 Supervisor de Qualidade|Responsável pelo processo de melhoria contínua. Semanalmente deve: Propor planos de ação para resolver causas; Acompanhar o plano; Implementar ações corretivas; Reportar os resultados
-| 
+-----|----- 
 Gerente do Projeto|Assegurar que o projeto fique dentro do escopo, do custo e do prazo acordados, monitorar os indicadores dos projetos, obter, selecionar e adquirir recursos humanos, financeiros e materiais, coordenar as partes interessadas, gerenciar conflitos, comunicar decisões e resultados.
 
 **Ferramentas: **
@@ -22,4 +22,8 @@ GitHub|Plataforma onde são inseridas as informações sobre o andamento do proj
 
 ## Gerenciamento de Qualidade
 
+**Garantia de Qualidade:**  Toda semana é atualizada a Lista de Checagem, o Quadro Kanban e o Project Libre. A partir dessas atualizações se sabe exatamente como anda o desenvolvimento, se foi necessário uma implementação, se algo foi deixado de lado, se houve atraso e até quais são as novas prioridades. Com o GitHub, através de commits, é visto quais desenvolvedores trabalham em qual parte e quanto cada um fez. É importante separar as atividades entre os desenvolvedores a fim de não sobrecarregá-los e garantir que todos tenham a quantidade igual de trabalho. Quando ocorre de não haver entrega, a semana seguinte terá uma nova entrega para consertar e retomar a qualidade do projeto. Dessa forma, não vai haver uma queda enorme de qualidade. Se todos esses fatores forem cumpridos, a qualidade não cairá, pois, mesmo que haja atraso, ficará claro o que deve ser feito para retomar o trabalho.
+
+
+**Controle de Qualidade:** Será feito monitoramento e verificação dos requisitos da aplicação em até uma semana após a entrega. Esse controle é feito pelo supervisor de qualidade que reporta para o gerente de projeto, o qual decidirá a progressão do projeto, alimentando o processo de melhoria contínua sempre. No final do processo de desenvolvimento haverá testes para validação da aplicação, por exemplo, o Teste de Funcionalidade/Operacional e o Teste de Segurança. O Teste de Funcionalidade/Operacional serve para testar as telas e interfaces da aplicação, se elas estão conectadas com um banco de dados e se os requisitos foram todos satisfeitos. O Teste de Segurança é para avaliar o quanto os dados dos usuários estarão protegidos.
 
