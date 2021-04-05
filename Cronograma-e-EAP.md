@@ -38,5 +38,5 @@
  
 # EAP
 
-[EAP](https://drive.google.com/file/d/1zL26Vb2ey30CqyZJEFnFTev1m3V2LTmU/view?usp=sharing)
+![EAP](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-roxo-1/blob/main/EAP - Grupo Roxo.jpg)
 
