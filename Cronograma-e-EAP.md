@@ -1,39 +1,37 @@
 # Cronograma
-**1 - Atendimento Médico por Celular**|**112 dias**|**11/02/21 07:00**|**02/06/21 17:00**
-:-----:|:-----:|:-----:|:-----:
-1.1 - Gerenciamento de Projeto|7 dias|11/02/21 07:00|17/02/21 17:00
-1.1.1 - Planejamento do Projeto|7 dias|11/02/21 07:00|17/02/21 17:00
-1.1.1.1 - Brainstorm de ideias|1 dia|11/02/21 07:00|11/02/21 17:00
-1.1.1.2 - Detalhamento de ideias|4 dias|12/02/21 08:00|15/02/21 17:00
-1.1.1.3 - Avaliação de Ideias|1 dia|16/02/21 08:00|16/02/21 17:00
-1.1.1.4 - Criação de um escopo|1 dia|17/02/21 08:00|17/02/21 17:00
-1.2 - Desenvolvimento do software|105 dias|18/02/21 07:00|02/06/21 17:00
-1.2.1 - Prototipação|7 dias|18/02/21 07:00|24/02/21 17:00
- 1.2.1.1 - Tela de Ligação|7 dias|18/02/21 07:00|24/02/21 17:00
- 1.2.1.2 - Tela de Busca de Orientações|7 dias|18/02/21 07:00|24/02/21 17:00
- 1.2.1.3 - Tela de Visulização de Histórico|7 dias|18/02/21 07:00|24/02/21 17:00
-1.2.1.4 - Tela de Registro |7 dias|18/02/21 07:00|24/02/21 17:00
- 1.2.1.5 - Tela para Atendente|7 dias|18/02/21 07:00|24/02/21 17:00
- 1.2.1.6 - Tela de Cadastro |7 dias|18/02/21 07:00|24/02/21 17:00
-1.2.2 - Front-End|49 dias|25/02/21 08:00|14/04/21 17:00
-1.2.2.1 - Estlização e responsividade|7 dias|25/02/21 08:00|03/03/21 17:00
-1.2.2.2 - Javascript básico / Componentização|7 dias|04/03/21 08:00|10/03/21 17:00
-1.2.2.4 - React, eventos e rotas|7 dias|11/03/21 08:00|17/03/21 17:00
-1.2.2.5 - React-Redux e mudança de estados |7 dias|18/03/21 08:00|24/03/21 17:00
-1.2.2.5 - Json server |7 dias|25/03/21 08:00|31/03/21 17:00
-1.2.2.6 - Estilização do UI|7 dias|01/04/21 08:00|07/04/21 17:00
-1.2.2.7 - AV1 - Entrega|7 dias|08/04/21 08:00|14/04/21 17:00
-1.2.3 - Back-End|42 dias|15/04/21 08:00|26/05/21 17:00
-1.2.3.1 - NodeJS / Express / Servlets|7 dias|15/04/21 08:00|21/04/21 17:00
-1.2.3.2 - MongoDB|7 dias|22/04/21 08:00|28/04/21 17:00
-1.2.3.3 - Autentificação |7 dias|29/04/21 08:00|05/05/21 17:00
-1.2.3.4 - Https, upload, coors, Oauth|7 dias|06/05/21 08:00|12/05/21 17:00
-1.2.3.5 - Documentação de API Rest|7 dias|13/05/21 08:00|19/05/21 17:00
-1.2.3.6 - AV2 - Entrega|7 dias|20/05/21 08:00|26/05/21 17:00
-1.2.4 - Implementação e testes|7 dias|27/05/21 08:00|02/06/21 17:00
-1.2.4.1 - Implemetação de dados|1 dia|27/05/21 08:00|27/05/21 17:00
-1.2.4.2 - Teste funcional/operacional|3 dias|28/05/21 08:00|30/05/21 17:00
-1.2.4.3 - Teste de Segurança|3 dias|31/05/21 08:00|02/06/21 17:00
+**REF NO.**|**ESCOPO**| | | |**BASELINE**|**FORECAST**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+1|ATENDIMENTO MÉDICO POR CELULAR| | | |11/02/2021|03/06/2021
+1.1|GERENCIAMENTO DO PROJETO| | | |11/02/2021|03/06/2021
+1.1.1|INICIAÇÃO DO PROJETO| | | |01/03/2021|08/03/2021
+1.1.2|PLANEJAMENTO DO PROJETO - ESCOPO E TEMPO| | | |08/03/2021|15/03/2021
+1.1.3|PLANEJAMENTO DE CUSTOS, QUALIDADE E RECURSOS | | | |15/03/2021|22/03/2021
+1.1.4|PLANO DE RISCOS E COMUNICAÇÃO | | | |22/03/2021|05/04/2021
+1.1.5|MONITORAMENTO E CONTROLE - TEMPO E ESCOPO | | | |05/04/2021|12/04/2021
+1.2|DESENVOLVIMENTO DO PROJETO | | | |18/02/2021|03/06/2021
+1.2.1|PROTOTIPAÇÃO DAS TELAS | | | |18/02/2021|25/02/2021
+1.2.1.1|TELA DE LIGAÇÃO| | | |18/02/2021|25/02/2021
+1.2.1.2|TELA DE BUSCA DE ORIENTAÇÕES| | | |18/02/2021|25/02/2021
+1.2.1.3|TELA DE VISUALIZAÇÃO DE HISTÓRICO | | | |18/02/2021|25/02/2021
+1.2.1.4|TELA PARA ATENDENTE| | | |18/02/2021|25/02/2021
+1.2.1.5|TELA DE CADASTRO| | | |18/02/2021|25/02/2021
+1.2.2|FRONT-END| | | |25/02/2021|08/04/2021
+1.2.2.1|ESTILIZAÇÃO E RESPONSIVIDADE| | | |25/02/2021|04/03/2021
+1.2.2.2|JAVASCRIPT BÁSICO / COMPONENTIZAÇÃO| | | |04/03/2021|11/03/2021
+1.2.2.3|REACT, EVENTOS E ROTAS| | | |11/03/2021|18/03/2021
+1.2.2.4|REACT-REDUX E MUDANÇA DE ESTADOS| | | |18/03/2021|25/03/2021
+1.2.2.5|JSON SERVER E ESTILIZAÇÃO DO UI | | | |25/03/2021|01/02/2021
+1.2.2.7|ENTREGA - AV1| | | |01/04/2021|08/04/2021
+1.2.3|BACK-END| | | |01/04/2021| 
+1.2.3.1|NODEJS / EXPRESS / SERVLETS| | | |01/04/2021|08/04/2021
+1.2.3.2|MONGODB| | | |08/04/2021|15/04/2021
+1.2.3.3|AUTENTIFICAÇÃO| | | |15/04/2021|22/04/2021
+1.2.3.4|HTTPS, UPLOAD, COORS, OAUTH| | | |22/04/2021|29/04/2021
+1.2.3.5|DOCUMENTAÇÃO DE API REST| | | |29/04/2021|06/05/2021
+1.2.3.6|ENTREGA - AV2| | | |06/05/2021|13/05/2021
+1.2.4|IMPLEMENTAÇÃO E TESTES| | | |13/05/2021|20/05/2021
+1.2.4.1|IMPLEMENTAÇÃO DE DADOS| | | |13/05/2021|20/05/2021
+1.2.4.2|TESTE FUNCIONAL/OPERACIONAL| | | |13/05/2021|20/05/2021
 
 # EAP
 
