@@ -45,3 +45,12 @@ FIM DO FRONT-END| | | |08/04/2021|DESENVOLVIMENTO
 INICIO DO BACK-END| | | |01/04/2021|DESENVOLVIMENTO
 FIM DO BACK-END| | | |13/05/2021|DESENVOLVIMENTO
 INICIO DOS TESTES FINAIS| | | |20/05/2021|DESENVOLVIMENTO
+
+## Questões e Problemas do Projeto (Issues)
+
+**ISSUE **| | |**REF NUM.**|**DESCRIÇÃO**|**RESPOSTA**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+ATRASO VALIDAÇÃO FORM| | |1.2.2.5|A parte de validação de formulário ficou atrasada. Foi entregue a validação na tela de login, mas ainda não foi feita validação no form de cadastro|Focar em resolver essa parte para dar continuidade ao escopo. Não é uma parte essencial para o fluxo, mas um desenvolver se preocupar em implementar a validação a fim de não acumular atrasos 
+ | | | | | 
+TELAS REDUNDANTES| | |1.2.1.6|A Tela de Registro e a de Cadastro significam a mesma coisa. Portanto uma delas deve ser retirada do escopo.|Solicitação de mudança enviada para mudança no escopo do projeto
+ | | | | | 
