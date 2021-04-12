@@ -1,5 +1,3 @@
-![Orçamento inicial do projeto](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-roxo-1/blob/main/Captura%20de%20Tela%20(18).png)
-
 **ETAPAS DO PROJETO**|**TEMPO ESTIMADO PARA CONCLUSÃO (EM DIAS)**|**CUSTO ESTIMADO DOS DESENVOLVEDORES WEB**|**CUSTO ESTIMADO DOS GERENTES DE PROJETO**|**ORÇAMENTO SOMADO**|**ORÇAMENTO EXTRA ADAPTADO PARA MAIOR TEMPO DE PROJETO (125%)**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 1 - Atendimento Médico por Celular|112|33,600|67,200|100,800|126,000
