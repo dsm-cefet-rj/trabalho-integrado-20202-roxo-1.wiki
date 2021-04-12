@@ -27,3 +27,6 @@ Concorrência|90%|MODERADO|Focar no diferencial de nossa aplicação, nossa prop
 Fraco Atendimento|10%|ALTO|Acompanhamento do crescimento do app para o atendimento nunca ser fraco
 Estimativas erradas|50%|ALTO|Revisão mensal das estimativas, de acordo com o progresso do projeto, das estimativas e ajustando-as se necessário
 Falha de Segurança|30%|MUITO ALTO|Rever e aumentar a segurança da aplicação, conforme aumento de usuários e crescimento da aplicação
+|90%|MODERADO|Focar no diferencial de nossa aplicação, nossa proposta de valor, e adquirir um espaço no mercado. Custos com Marketing
+|10%|ALTO|Acompanhamento do crescimento do app para o atendimento nunca ser fraco
+|50%|ALTO|Revisão mensal das estimativas, de acordo com o progresso do projeto, das estimativas e ajustando-as se necessário
