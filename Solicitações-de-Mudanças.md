@@ -1,6 +1,6 @@
 Todas as solicitações de mudanças que venham a ser necessárias no projeto devem ser requeridas seguindo o modelo abaixo:
 
-[Modelo de documento de solicitação de mudanças](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-roxo-1/blob/main/Documento_solicitacao_mudancas.pdf)
+[Modelo de documento de solicitação de mudanças](https://drive.google.com/file/d/1wJcY0m_EB-7hbeb0kmphSinvDE6xU05L/view?usp=sharing)
 
 **Link para o modelo para edição:**
 
@@ -8,5 +8,5 @@ Todas as solicitações de mudanças que venham a ser necessárias no projeto de
 
 **Solicitações feitas até o momento:**
 
-[Solicitação de mudança de escopo](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-roxo-1/blob/main/Solicitacao_mudanca_escopo.pdf)
+[Solicitação de mudança de escopo](https://drive.google.com/file/d/1bHqtwzVCcNP6m0z6ji_mtiRizc5Xeu4d/view?usp=sharing)
 
