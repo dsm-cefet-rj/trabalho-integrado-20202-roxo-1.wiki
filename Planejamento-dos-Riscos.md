@@ -23,10 +23,10 @@ Comunicação ruim|30%|R$3600|0,3 * 3.600 = R$1.080
 Atraso na Entrega|50%|R$12.600|0,5 * 12.600 = R$6.300
 Falta de Controle|30%|R$6.300|0,3 * 6.300 = R$1.890
 Sobrecarga de Trabalho|50%|R$22.400|0.5 * 22.400 = R$11.200
-Concorrência|90%|40% do lucro|Focar no diferencial de nossa aplicação, nossa proposta de valor, e adquirir um espaço no mercado. Custos com Marketing
-Fraco Atendimento|10%|50% do lucro|Acompanhamento do crescimento do app para o atendimento nunca ser fraco
+Concorrência|90%|R$41.700|0,9 * 41.700 = R$37.500
+Fraco Atendimento|10%|R$52.160|R$5.200
 Estimativas erradas|50%|R$25.200|0,5 * 25.200 = R$11.100
-Falha de Segurança|30%|80% do lucro|Rever e aumentar a segurança da aplicação, conforme aumento de usuários e crescimento da aplicação
-Farmácias parceiras|70%|50 do lucro%|Focar no diferencial de nossa aplicação, nossa proposta de valor, e adquirir um espaço no mercado. Custos com Marketing
-Preocupação com saúde|90%|70% do lucro|Acompanhamento do crescimento do app para o atendimento nunca ser fraco
-Pandemia|90%|R$93.900|0,9 * 93.900 = R$84.500
+Falha de Segurança|30%|R$728.800|0,3 * 728.800 = R$218.640
+Farmácias parceiras|70%|- R$455.500|0,7 * -455.500 = -R$318.850
+Preocupação com saúde|90%|- R$72.800|0,9 * -72.800 = -R$65.520
+Pandemia|90%|R$93.900|0,9 * 93.900 = -R$84.500
