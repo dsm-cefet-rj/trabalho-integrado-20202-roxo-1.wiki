@@ -20,7 +20,7 @@ Falha de Segurança|BAIXO|MUITO ALTO|Rever e aumentar a segurança da aplicaçã
 **RISCO**|**PROBABILIDADE**|**IMPACTO**|**RECURSOS**
 :-----:|:-----:|:-----:|:-----:
 Comunicação ruim|30%|MUITO BAIXO|No pior dos casos haverá a necessidade de outra reunião para todos os membros estarem a par da entrega/escopo
-Atraso na Entrega|50%|BAIXO|Adiar a data dessa entrega com a da próxima semana junto com a próxima
+Atraso na Entrega|50%|R$12.600|0,5*12.600= R$6.300
 Falta de Controle|30%|MODERADO|Verificação dos requisitos e recursos deve ser feita após a entrega para identificar o problema
 Sobrecarga de Trabalho|50%|MODERADO|Trabalho deve ser dividido igualmente entre os desenvolvedores para garantir que todos trabalhem suas horas e ninguém fique submerso em tarefas
 Concorrência|90%|MODERADO|Focar no diferencial de nossa aplicação, nossa proposta de valor, e adquirir um espaço no mercado. Custos com Marketing
