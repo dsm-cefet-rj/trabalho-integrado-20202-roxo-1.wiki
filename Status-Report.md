@@ -4,7 +4,7 @@
 
 **STATUS**|**REF NO.**|**ESCOPO**| | | |**INÍCIO**|**FIM**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
- -|1|SOS - SISTEMA DE ORIENTAÇÕES DE SAÚDE| | | |11/02/2021|03/06/2021
+ ATRASO |1|SOS - SISTEMA DE ORIENTAÇÕES DE SAÚDE| | | |11/02/2021|03/06/2021
  -|1.1|GERENCIAMENTO DO PROJETO| | | |11/02/2021|03/06/2021
 Completo|1.1.1|INICIAÇÃO DO PROJETO| | | |01/03/2021|08/03/2021
 Completo|1.1.2|PLANEJAMENTO DO PROJETO - ESCOPO E TEMPO| | | |08/03/2021|15/03/2021
