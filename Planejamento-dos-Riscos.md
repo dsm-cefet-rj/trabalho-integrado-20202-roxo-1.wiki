@@ -29,4 +29,4 @@ Estimativas erradas|50%|R$25.200|0,5 * 25.200 = R$11.100
 Falha de Segurança|30%|80% do lucro|Rever e aumentar a segurança da aplicação, conforme aumento de usuários e crescimento da aplicação
 Farmácias parceiras|70%|50 do lucro%|Focar no diferencial de nossa aplicação, nossa proposta de valor, e adquirir um espaço no mercado. Custos com Marketing
 Preocupação com saúde|90%|70% do lucro|Acompanhamento do crescimento do app para o atendimento nunca ser fraco
-Pandemia|90%|90% do lucro|Revisão mensal das estimativas, de acordo com o progresso do projeto, das estimativas e ajustando-as se necessário
+Pandemia|90%|R$93.900|0,9 * 93.900 = R$84.500
