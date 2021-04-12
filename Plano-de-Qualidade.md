@@ -15,9 +15,23 @@ Microsoft Teams|Plataforma onde detalhes das entregas é inserido e onde o grupo
 
 ## Gerenciamento de Qualidade
 
-**Garantia de Qualidade:**  Toda semana é atualizada a Lista de Checagem e o Project Libre. A partir dessas atualizações se sabe exatamente como anda o desenvolvimento, se foi necessário uma implementação, se algo foi deixado de lado, se houve atraso e até quais são as novas prioridades. Quando ocorre de não haver entrega, a semana seguinte terá uma nova entrega para consertar e retomar a qualidade do projeto. Dessa forma, não vai haver uma queda enorme de qualidade. Se todos esses fatores forem cumpridos, a qualidade não cairá, pois, mesmo que haja atraso, ficará claro o que deve ser feito para retomar o trabalho. E tem o Microsoft Teams para reuniões, comunicação em geral, entre as equipes permitindo que todos tenham um bom entendimento do projeto/entrega. Quando houver a publicação do app, a garantia de qualidade depende de como vamos treinar nossos atendentes e atingir clientes. A garantia vem do monitoramento do número de usuários e do trabalho dos atendentes.  
+**Garantia de Qualidade:**  
+
+-Toda semana é atualizada a Lista de Checagem e o Project Libre, com isso temos Status-Reports semanais e atualizados. A partir dessas atualizações se sabe exatamente como anda o desenvolvimento, se foi necessário uma implementação, se algo foi deixado de lado, se houve atraso e até quais são as novas prioridades. 
+
+-Quando ocorre de não haver entrega, a semana seguinte terá uma nova entrega para consertar e retomar a qualidade do projeto. Dessa forma, não vai haver uma queda enorme de qualidade. Se todos esses fatores forem cumpridos, a qualidade não cairá, pois, mesmo que haja atraso, ficará claro o que deve ser feito para retomar o trabalho. 
+
+-E há o Microsoft Teams para reuniões, comunicação em geral, entre as equipes permitindo que todos tenham um bom entendimento do projeto/entrega. Quando houver a publicação do app, a garantia de qualidade depende de como vamos treinar nossos atendentes e atingir clientes. A garantia vem do monitoramento do número de usuários e do trabalho dos atendentes.  
 
 
 
-**Controle de Qualidade:** Será feito monitoramento e verificação dos requisitos da aplicação em até uma semana após a entrega. Esse controle é feito pelo supervisor de qualidade que reporta para o gerente de projeto, o qual decidirá a progressão do projeto, alimentando o processo de melhoria contínua sempre. Com o GitHub, através de commits, é visto quais desenvolvedores trabalham em qual parte e quanto cada um fez. É importante separar as atividades entre os desenvolvedores a fim de não sobrecarregá-los e garantir que todos tenham a quantidade igual de trabalho. No final do processo de desenvolvimento haverá testes para validação da aplicação, por exemplo, o Teste de Funcionalidade/Operacional e o Teste de Segurança. O Teste de Funcionalidade/Operacional serve para testar as telas e interfaces da aplicação, se elas estão conectadas com um banco de dados e se os requisitos foram todos satisfeitos. O Teste de Segurança é para avaliar o quanto os dados dos usuários estarão protegidos, e deverá ser feito todo mês após o lançamento da aplicação.
+**Controle de Qualidade:** 
+
+-Será feito monitoramento e verificação dos requisitos da aplicação em até uma semana após a entrega. Esse controle é feito pelo supervisor de qualidade que reporta para o gerente de projeto, o qual decidirá a progressão do projeto, alimentando o processo de melhoria contínua sempre. 
+
+-Com o GitHub, através de commits, é visto quais desenvolvedores trabalham em qual parte e quanto cada um fez. É importante separar as atividades entre os desenvolvedores a fim de não sobrecarregá-los e garantir que todos tenham a quantidade igual de trabalho. 
+
+-Durante e no final do processo de desenvolvimento haverá testes para validação da aplicação, por exemplo, o Teste de Funcionalidade/Operacional O Teste de Funcionalidade/Operacional, o qual serve para testar as telas e interfaces da aplicação, se elas estão conectadas com um banco de dados e se os requisitos foram todos satisfeitos. 
+
+-Sempre que há uma entrega, todos os testes das etapas anteriores são refeitos ou revisitados para garantir que tudo está como deveria ou se há necessidade de alteração no que já foi entregue.
 
