@@ -19,7 +19,7 @@ Falha de Segurança|BAIXO|MUITO ALTO|Rever e aumentar a segurança da aplicaçã
 
 **RISCO**|**PROBABILIDADE**|**IMPACTO**|**RECURSOS (R$196.490)**
 :-----:|:-----:|:-----:|:-----:
-Comunicação ruim|30%|R$3600|0,3 * 3.600 = R$1.080
+Comunicação ruim|30%|R$3.600|0,3 * 3.600 = R$1.080
 Atraso na Entrega|50%|R$12.600|0,5 * 12.600 = R$6.300
 Falta de Controle|30%|R$6.300|0,3 * 6.300 = R$1.890
 Sobrecarga de Trabalho|50%|R$22.400|0.5 * 22.400 = R$11.200
