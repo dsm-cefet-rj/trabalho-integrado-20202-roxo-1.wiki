@@ -17,14 +17,14 @@ Falha de Segurança|BAIXO|MUITO ALTO|Rever e aumentar a segurança da aplicaçã
 
 # Análise Quantitativa dos Riscos
 
-**RISCO**|**PROBABILIDADE**|**IMPACTO**|**RECURSOS**
+**RISCO**|**PROBABILIDADE**|**IMPACTO**|**RECURSOS (R$196.490)**
 :-----:|:-----:|:-----:|:-----:
 Comunicação ruim|30%|R$3600|0,3 * 3.600 = R$1.080
 Atraso na Entrega|50%|R$12.600|0,5 * 12.600 = R$6.300
 Falta de Controle|30%|R$6.300|0,3 * 6.300 = R$1.890
 Sobrecarga de Trabalho|50%|R$22.400|0.5 * 22.400 = R$11.200
-Concorrência|90%|R$41.700|0,9 * 41.700 = R$37.500
-Fraco Atendimento|10%|R$52.160|R$5.200
+Concorrência|90%|R$455.500|0,9 * 455.500 = R$409.950
+Fraco Atendimento|10%|R$52.160|0,1 * 52.160 = R$5.200
 Estimativas erradas|50%|R$25.200|0,5 * 25.200 = R$11.100
 Falha de Segurança|30%|R$728.800|0,3 * 728.800 = R$218.640
 Farmácias parceiras|70%|- R$455.500|0,7 * -455.500 = -R$318.850
