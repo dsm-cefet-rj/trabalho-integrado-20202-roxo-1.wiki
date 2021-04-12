@@ -1,6 +1,6 @@
 **ETAPAS DO PROJETO**|**TEMPO ESTIMADO PARA CONCLUSÃO (EM DIAS)**|**CUSTO ESTIMADO DOS DESENVOLVEDORES WEB**|**CUSTO ESTIMADO DOS GERENTES DE PROJETO**|**ORÇAMENTO SOMADO**|**ORÇAMENTO EXTRA ADAPTADO PARA MAIOR TEMPO DE PROJETO (125%)**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-1 - Atendimento Médico por Celular|112|33,600|67,200|100,800|126,000
+1 - SOS - Sistema de Orientações de Saúde|112|33,600|67,200|100,800|126,000
 1.1 - Gerenciamento de Projeto|7|2,100|4,200|6,300|7,875
 1.1.1 - Planejamento do Projeto|7|2,100|4,200|6,300|7,875
 1.1.1.1 - Brainstorm de ideias|1|300|600|900|1,125
