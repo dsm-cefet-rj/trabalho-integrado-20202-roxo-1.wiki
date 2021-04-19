@@ -17,7 +17,7 @@ Falha de Segurança|BAIXO|MUITO ALTO|Rever e aumentar a segurança da aplicaçã
 
 # Análise Quantitativa dos Riscos
 
-**RISCO**|**PROBABILIDADE**|**IMPACTO**|**RECURSOS (R$196.490)**
+**RISCO**|**PROBABILIDADE**|**IMPACTO**|**RECURSOS (R$20.470)**
 :-----:|:-----:|:-----:|:-----:
 Comunicação ruim|30%|R$3.600|R$1.080
 Atraso na Entrega|50%|R$12.600|R$6.300
