@@ -5,7 +5,7 @@
 ## Report 19/04/2021
 [StatusReport-19/04](https://drive.google.com/file/d/1-2HXueNLwm6Yd2mUu6RO78QwqtMiyQwd/view?usp=sharing)
 
-**Valor Agregado**| | 
+| **Valor Agregado**| | 
 :-----:|:-----:|:-----:
 ID|% Conclusão|Valor
 1.2.1|100%|2100
@@ -22,7 +22,7 @@ ID|% Conclusão|Valor
 1.2.3.3|0%|0
 TOTAL| |7770
 
-**Valor Planejado**| 
+| **Valor Planejado**| 
 :-----:|:-----:
 ID|Valor
 1.2.1|2100
